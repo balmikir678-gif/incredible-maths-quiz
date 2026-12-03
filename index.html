@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071b49">
+<meta name="description" content="Incredible Maths Academy - Learn, Practice and Excel for SSC, Banking, Railway and Government Exams.">
+<title>Incredible Maths Academy | Government Exam Preparation</title>
+<style>
+:root{--navy:#071b49;--blue:#123d83;--gold:#ffcc27;--red:#ed3038;--ink:#14213d;--muted:#63708a;--paper:#f4f7fc;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:20;box-shadow:0 4px 18px #00102e55}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;font-size:19px;line-height:1.1}.logo{width:48px;height:48px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:25px}.brand small{display:block;color:var(--gold);font-size:13px;letter-spacing:1px;margin-top:4px}
+nav{display:flex;gap:22px;align-items:center;font-size:14px;font-weight:700}nav a:hover{color:var(--gold)}.navbtn,.btn{display:inline-block;border:0;border-radius:999px;padding:12px 20px;background:var(--gold);color:var(--navy);font-weight:900;cursor:pointer}
+.menu{display:none;background:transparent;border:1px solid #ffffff66;color:white;border-radius:8px;padding:8px 12px;font-size:20px}
+.hero{background:radial-gradient(circle at 82% 20%,#245ba4 0,transparent 28%),linear-gradient(120deg,#06163d,#123d83);color:white;padding:76px 0 66px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}.eyebrow{color:var(--gold);font-weight:900;letter-spacing:2px;text-transform:uppercase;font-size:13px}
+h1{font-size:clamp(38px,6vw,66px);line-height:1.04;margin:14px 0 18px;letter-spacing:-1.5px}h1 span{color:var(--gold)}.hero p{font-size:18px;color:#e0e9ff;max-width:650px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn.primary{background:var(--red);color:white}.btn.outline{background:transparent;border:1px solid #ffffff99;color:white}.hero-card{background:#ffffff12;border:1px solid #ffffff3d;border-radius:24px;padding:26px;text-align:center;backdrop-filter:blur(6px)}.crest{width:112px;height:112px;margin:0 auto 14px;border:4px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-size:55px;color:var(--gold);background:#ffffff0b}.hero-card h2{margin:4px 0;color:var(--gold);font-size:25px}.hero-card p{font-size:14px;margin:8px auto;color:#e4edff}
+.stats{background:white;box-shadow:0 8px 25px #0a255015;border-radius:18px;padding:22px;margin-top:-28px;position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;text-align:center}.stat strong{display:block;font-size:22px;color:var(--blue)}.stat span{font-size:13px;color:var(--muted)}
+section{padding:68px 0}.section-head{text-align:center;margin:0 auto 34px;max-width:700px}.section-head .eyebrow{color:#a27600}.section-head h2{font-size:clamp(28px,4vw,40px);color:var(--navy);margin:8px 0}.section-head p{color:var(--muted);margin:0}
+.exam-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.exam{background:white;padding:24px;border-radius:17px;border:1px solid #e5eaf3;box-shadow:0 8px 24px #0b24500b;transition:.2s}.exam:hover{transform:translateY(-4px);box-shadow:0 14px 28px #0b245018}.exam .ico{font-size:32px}.exam h3{color:var(--navy);margin:8px 0 4px}.exam p{margin:0;color:var(--muted);font-size:14px}
+.features{background:#eaf0fb}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature{background:white;border-radius:15px;padding:22px}.feature b{display:block;color:var(--navy);margin:8px 0}.feature span{font-size:28px}
+.quiz-panel{background:white;border-radius:20px;max-width:760px;margin:auto;padding:28px;box-shadow:0 12px 36px #061b4920;border:1px solid #e5eaf3}.quiz-top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:14px}.question{font-size:22px;font-weight:800;color:var(--navy);margin:24px 0 18px}.options{display:grid;gap:10px}.option{padding:13px 15px;border:1px solid #dce3ef;border-radius:12px;background:white;text-align:left;font-size:16px;cursor:pointer}.option:hover{border-color:var(--blue);background:#f2f6ff}.option.correct{border-color:#169b61;background:#e9f9f1}.option.wrong{border-color:#d9363e;background:#fff0f0}.feedback{min-height:28px;font-weight:700;margin:12px 0}.quiz-controls{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.quiz-controls .btn{background:var(--navy);color:white}.quiz-controls .btn:disabled{opacity:.4;cursor:not-allowed}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}.about-card{background:var(--navy);color:white;border-radius:20px;padding:30px}.about-card h3{color:var(--gold);font-size:26px;margin-top:0}.about-card p{color:#e2eaff}.checklist{padding:0;list-style:none}.checklist li{padding:8px 0}.checklist li:before{content:"✓";color:#169b61;font-weight:900;margin-right:10px}
+.cta{background:linear-gradient(110deg,#09204e,#174b95);color:white;text-align:center;padding:55px 20px;border-radius:22px}.cta h2{font-size:clamp(28px,4vw,40px);margin:0 0 8px}.cta p{color:#e0eaff;margin:0 0 22px}
+footer{background:#041331;color:#dce6ff;padding:34px 0 18px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.foot strong{color:var(--gold)}.copyright{text-align:center;border-top:1px solid #ffffff22;margin-top:22px;padding-top:16px;font-size:12px;color:#aab8d5}
+.small-note{font-size:12px;color:var(--muted);text-align:center;margin-top:14px}
+@media(max-width:800px){.hero-grid,.about-grid{grid-template-columns:1fr}.hero{padding:54px 0}.hero-card{max-width:420px;margin:auto}.exam-grid,.feature-grid{grid-template-columns:repeat(2,1fr)}nav{display:none;position:absolute;top:76px;left:0;right:0;background:var(--navy);padding:18px 4%;flex-direction:column;align-items:flex-start}.nav.open nav{display:flex}.menu{display:block}.navbtn{display:none}}
+@media(max-width:520px){.exam-grid,.feature-grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.quiz-panel{padding:20px}.brand{font-size:16px}.hero p{font-size:16px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav" id="nav">
+  <a class="brand" href="#home"><span class="logo">∑</span><span>INCREDIBLE<small>MATHS ACADEMY</small></span></a>
+  <button class="menu" id="menu" aria-label="Open menu">☰</button>
+  <nav>
+    <a href="#home">Home</a><a href="#exams">Exams</a><a href="#features">Courses</a><a href="#quiz">Free Quiz</a><a href="#about">About</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="navbtn" href="#quiz">Start Free Quiz →</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+  <div><div class="eyebrow">Learn • Practice • Excel</div>
+    <h1>Prepare Smarter.<br><span>Score Higher.</span></h1>
+    <p>Focused preparation for SSC, Banking, Railway and other government competitive examinations. Build concepts, practise regularly and track your progress.</p>
+    <div class="hero-actions"><a class="btn primary" href="#quiz">▶ Start Free Quiz</a><a class="btn outline" href="#exams">Explore Exams</a></div>
+  </div>
+  <div class="hero-card"><div class="crest">∑</div><h2>Incredible Maths Academy</h2><p>Government Exam Preparation</p><p><b>Maths • Reasoning • English • General Awareness</b></p><p>Guidance by <b>Ram Kumar Balmiki</b><br>Founder & Maths Mentor</p></div>
+</div></section>
+<div class="wrap stats">
+  <div class="stat"><strong>SSC</strong><span>CGL • CHSL • MTS • GD</span></div>
+  <div class="stat"><strong>Banking</strong><span>IBPS • SBI • RRB</span></div>
+  <div class="stat"><strong>Railway</strong><span>NTPC • Group D • ALP</span></div>
+  <div class="stat"><strong>State Exams</strong><span>MP & other states</span></div>
+</div>
+<section id="exams"><div class="wrap"><div class="section-head"><div class="eyebrow">Your target, your preparation</div><h2>Exams We Cover</h2><p>Choose your goal and strengthen the subjects required for your examination.</p></div>
+<div class="exam-grid">
+  <article class="exam"><div class="ico">📘</div><h3>SSC Exams</h3><p>CGL, CHSL, MTS, GD, CPO and other SSC examinations.</p></article>
+  <article class="exam"><div class="ico">🏦</div><h3>Banking Exams</h3><p>IBPS PO, Clerk, SBI PO, Clerk and Regional Rural Banks.</p></article>
+  <article class="exam"><div class="ico">🚆</div><h3>Railway Exams</h3><p>RRB NTPC, Group D, ALP and other railway recruitment exams.</p></article>
+  <article class="exam"><div class="ico">🏛️</div><h3>State Government</h3><p>MPESB, Patwari, Police and other state-level opportunities.</p></article>
+  <article class="exam"><div class="ico">🎖️</div><h3>Defence Exams</h3><p>NDA, CDS and other defence-entry exam preparation.</p></article>
+  <article class="exam"><div class="ico">🎯</div><h3>Other Competitive Exams</h3><p>Build core aptitude and general studies skills for your target exam.</p></article>
+</div></div></section>
+<section class="features" id="features"><div class="wrap"><div class="section-head"><div class="eyebrow">Learn at your pace</div><h2>Study, Practise & Improve</h2><p>Useful learning resources to support consistent preparation.</p></div>
+<div class="feature-grid">
+  <div class="feature"><span>🧠</span><b>Concept-Based Maths</b><div>Arithmetic, algebra, geometry, mensuration and advanced maths practice.</div></div>
+  <div class="feature"><span>🧩</span><b>Reasoning Practice</b><div>Topic-wise questions to develop speed, accuracy and logical thinking.</div></div>
+  <div class="feature"><span>📚</span><b>English & Vocabulary</b><div>Grammar, comprehension and vocabulary-building practice.</div></div>
+  <div class="feature"><span>🌏</span><b>General Awareness</b><div>Static GK, general science and current-affairs revision.</div></div>
+  <div class="feature"><span>📝</span><b>Mock Tests & PYQs</b><div>Practice exam-style questions and previous-year questions.</div></div>
+  <div class="feature"><span>📊</span><b>Performance Review</b><div>Check your score and review answers after each practice quiz.</div></div>
+</div></div></section>
+<section id="quiz"><div class="wrap"><div class="section-head"><div class="eyebrow">Try a sample test</div><h2>Free Maths Quiz</h2><p>Five sample aptitude questions. Select an answer and check your result instantly.</p></div>
+<div class="quiz-panel">
+  <div class="quiz-top"><span id="progress">Question 1 of 5</span><span id="score">Score: 0</span></div>
+  <div class="question" id="question">If 25% of a number is 60, what is the number?</div>
+  <div class="options" id="options"></div><div class="feedback" id="feedback" aria-live="polite"></div>
+  <div class="quiz-controls"><span class="small-note" id="hint">Choose one option</span><button class="btn" id="next" disabled>Next Question →</button></div>
+</div><p class="small-note">This is a sample practice quiz, not an official examination or ranking test.</p>
+</div></section>
+<section id="about"><div class="wrap about-grid">
+  <div><div class="eyebrow">About the academy</div><h2 style="font-size:36px;color:var(--navy)">Your Success, Our Mission.</h2><p>Incredible Maths Academy aims to make competitive-exam preparation structured, understandable and practice-focused. Our learning approach puts concept clarity, regular revision and question practice first.</p>
+  <ul class="checklist"><li>Simple explanations and step-by-step methods</li><li>Topic-wise practice for competitive exams</li><li>Focus on accuracy, speed and consistency</li><li>Supportive learning for aspirants</li></ul></div>
+  <div class="about-card"><h3>Meet Your Mentor</h3><h2>Ram Kumar Balmiki</h2><p>Founder & Maths Mentor</p><p>Mathematics graduate with a focus on helping learners build strong fundamentals and confidence for competitive examinations.</p><p><b>Our motto:</b> Learn with clarity. Practise with purpose. Improve every day.</p></div>
+</div></section>
+<section id="contact"><div class="wrap"><div class="cta"><h2>Ready to Begin Your Preparation?</h2><p>Start with the free sample quiz and make learning a daily habit.</p><a class="btn primary" href="#quiz">Start Free Quiz Now →</a></div><p class="small-note">Contact details can be added here when your official phone number, email or social links are ready.</p></div></section>
+</main>
+<footer><div class="wrap"><div class="foot"><div><strong>INCREDIBLE MATHS ACADEMY</strong><br>Learn • Practice • Excel</div><div>SSC · Banking · Railway · State Exams · Defence</div><div>Founder: Ram Kumar Balmiki</div></div><div class="copyright">© <span id="year"></span> Incredible Maths Academy. All rights reserved.</div></div></footer>
+<script>
+const questions=[
+ {q:"If 25% of a number is 60, what is the number?",o:["120","180","240","300"],a:2,e:"25% = 1/4. Number = 60 × 4 = 240."},
+ {q:"A train covers 180 km in 3 hours. What is its average speed?",o:["50 km/h","60 km/h","70 km/h","90 km/h"],a:1,e:"Speed = Distance ÷ Time = 180 ÷ 3 = 60 km/h."},
+ {q:"Find the average of 12, 18, 20 and 30.",o:["18","19","20","21"],a:2,e:"Average = (12 + 18 + 20 + 30) ÷ 4 = 20."},
+ {q:"What is the simple interest on ₹1,000 at 5% per year for 2 years?",o:["₹50","₹75","₹100","₹150"],a:2,e:"SI = (P × R × T) ÷ 100 = (1000 × 5 × 2) ÷ 100 = ₹100."},
+ {q:"If the ratio is 2:3 and the total is 40, what is the smaller part?",o:["12","16","20","24"],a:1,e:"Total parts = 5. One part = 40 ÷ 5 = 8. Smaller part = 2 × 8 = 16."}
+];
+let index=0,score=0,answered=false;
+const qEl=document.getElementById("question"),opts=document.getElementById("options"),fb=document.getElementById("feedback"),next=document.getElementById("next");
+function render(){answered=false;let q=questions[index];qEl.textContent=q.q;opts.innerHTML="";fb.textContent="";next.disabled=true;next.textContent=index===questions.length-1?"See Result →":"Next Question →";document.getElementById("progress").textContent=`Question ${index+1} of ${questions.length}`;document.getElementById("score").textContent=`Score: ${score}`;q.o.forEach((v,i)=>{let b=document.createElement("button");b.className="option";b.textContent=String.fromCharCode(65+i)+". "+v;b.addEventListener("click",()=>choose(i,b));opts.appendChild(b)})}
+function choose(i,button){if(answered)return;answered=true;let q=questions[index],buttons=[...opts.children];buttons.forEach((b,j)=>{b.disabled=true;if(j===q.a)b.classList.add("correct")});if(i===q.a){score++;fb.textContent="Correct! "+q.e;fb.style.color="#138653"}else{button.classList.add("wrong");fb.textContent="Not quite. "+q.e;fb.style.color="#c52b35"}document.getElementById("score").textContent=`Score: ${score}`;next.disabled=false}
+next.addEventListener("click",()=>{if(index<questions.length-1){index++;render()}else{qEl.textContent=`Quiz complete! You scored ${score} out of ${questions.length}.`;opts.innerHTML="";fb.textContent=score>=4?"Excellent work! Keep practising.":"Good effort! Review the solutions and try again.";next.textContent="Try Again";next.disabled=false;next.onclick=()=>{index=0;score=0;next.onclick=null;render()}}});
+document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("menu").addEventListener("click",()=>document.getElementById("nav").classList.toggle("open"));
+document.querySelectorAll("nav a").forEach(a=>a.addEventListener("click",()=>document.getElementById("nav").classList.remove("open")));
+render();
+</script>
+</body>
+</html>
